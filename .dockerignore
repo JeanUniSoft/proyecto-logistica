@@ -1,0 +1,5 @@
+﻿# Lo que NO se envia al contexto de construccion
+.env
+.git
+database
+*.md
