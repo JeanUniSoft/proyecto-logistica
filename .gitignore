@@ -1,0 +1,5 @@
+# Credenciales reales: nunca a GitHub
+.env
+# Basura del sistema operativo
+.DS_Store
+Thumbs.db
